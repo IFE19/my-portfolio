@@ -1,0 +1,1739 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Grant Ejimone - Technical Content Writer & Marketing Copywriter
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <!-- EmailJS SDK -->
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script type="text/javascript">
+      (function () {
+        emailjs.init("5rUnT9-vyCGBPWDB3");
+      })();
+    </script>
+    <style>
+      :root {
+        --primary: #0a1628;
+        --accent: #0066cc;
+        --accent-bright: #0080ff;
+        --text: #1a1a1a;
+        --text-light: #4a4a4a;
+        --background: #fafaf8;
+        --surface: #ffffff;
+        --border: #e5e5e0;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Source Serif 4", Georgia, serif;
+        background: var(--background);
+        color: var(--text);
+        line-height: 1.7;
+        font-size: 17px;
+      }
+
+      .header {
+        background: var(--primary);
+        color: white;
+        padding: 1.5rem 2rem;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        border-bottom: 3px solid var(--accent);
+      }
+
+      .header-content {
+        max-width: 1400px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+      }
+
+      .nav {
+        display: flex;
+        gap: 2rem;
+      }
+
+      .nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 0.95rem;
+        font-weight: 600;
+        transition: color 0.2s;
+      }
+
+      .nav a:hover {
+        color: var(--accent-bright);
+      }
+
+      .hero {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 5rem 2rem 4rem;
+        position: relative;
+      }
+
+      .hero-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: start;
+      }
+
+      .hero-left {
+        max-width: 600px;
+      }
+
+      .hero-right {
+        background: var(--surface);
+        padding: 2rem;
+        border: 2px solid var(--accent);
+        box-shadow: 0 10px 40px rgba(0, 102, 204, 0.1);
+      }
+
+      .kicker {
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.15em;
+        color: var(--accent);
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+        animation: fadeIn 0.6s ease-out;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .status-indicator {
+        width: 10px;
+        height: 10px;
+        background: #10b981;
+        border-radius: 50%;
+        display: inline-block;
+        animation: pulse 2s ease-in-out infinite;
+        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+        }
+
+        50% {
+          box-shadow: 0 0 0 8px rgba(16, 185, 129, 0);
+        }
+      }
+
+      .hero-headline {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2.5rem, 5vw, 4rem);
+        font-weight: 900;
+        line-height: 1.1;
+        margin-bottom: 1.5rem;
+        letter-spacing: -0.02em;
+        animation: fadeIn 0.6s ease-out 0.1s backwards;
+      }
+
+      .hero-deck {
+        font-size: clamp(1.1rem, 1.5vw, 1.3rem);
+        line-height: 1.6;
+        color: var(--text-light);
+        margin-bottom: 2.5rem;
+        animation: fadeIn 0.6s ease-out 0.2s backwards;
+      }
+
+      .cta-group {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+        animation: fadeIn 0.6s ease-out 0.3s backwards;
+      }
+
+      .featured-by {
+        margin-top: 3rem;
+        padding-top: 2rem;
+        border-top: 1px solid var(--border);
+        animation: fadeIn 0.6s ease-out 0.4s backwards;
+      }
+
+      .featured-label {
+        font-size: 0.85rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--text-light);
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+
+      .featured-logos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem 2rem;
+        align-items: center;
+      }
+
+      .featured-item {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: var(--text-light);
+        opacity: 0.7;
+        transition: all 0.3s;
+        letter-spacing: -0.01em;
+      }
+
+      .featured-item:hover {
+        opacity: 1;
+        color: var(--accent);
+      }
+
+      .btn {
+        padding: 1rem 2rem;
+        font-size: 1rem;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s;
+        font-family: "Source Serif 4", serif;
+      }
+
+      .btn-primary {
+        background: var(--accent);
+        color: white;
+      }
+
+      .btn-primary:hover {
+        background: var(--accent-bright);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0, 102, 204, 0.3);
+      }
+
+      .btn-secondary {
+        background: transparent;
+        color: var(--accent);
+        border: 2px solid var(--accent);
+      }
+
+      .btn-secondary:hover {
+        background: var(--accent);
+        color: white;
+        transform: translateY(-2px);
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin-top: 2.5rem;
+        animation: fadeIn 0.6s ease-out 0.5s backwards;
+      }
+
+      .quick-form-title {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+        color: var(--primary);
+        line-height: 1.2;
+      }
+
+      .quick-form-subtitle {
+        font-size: 0.85rem;
+        color: var(--text-light);
+        margin-bottom: 1.5rem;
+        line-height: 1.4;
+      }
+
+      .quick-form {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .quick-form .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+      }
+
+      .quick-form label {
+        font-weight: 600;
+        font-size: 0.85rem;
+      }
+
+      .quick-form input,
+      .quick-form select,
+      .quick-form textarea {
+        padding: 0.75rem;
+        border: 1px solid var(--border);
+        font-family: "Source Serif 4", serif;
+        font-size: 0.9rem;
+        background: var(--background);
+        transition: border-color 0.3s;
+      }
+
+      .quick-form input:focus,
+      .quick-form select:focus,
+      .quick-form textarea:focus {
+        outline: none;
+        border-color: var(--accent);
+      }
+
+      .quick-form textarea {
+        min-height: 80px;
+        resize: vertical;
+      }
+
+      .quick-form .btn-primary {
+        width: 100%;
+        font-size: 0.9rem;
+        padding: 0.875rem;
+      }
+
+      .stat {
+        text-align: left;
+      }
+
+      .stat-number {
+        font-family: "Playfair Display", serif;
+        font-size: 2.5rem;
+        font-weight: 900;
+        color: var(--accent);
+        display: block;
+        margin-bottom: 0.5rem;
+      }
+
+      .stat-label {
+        font-size: 0.9rem;
+        color: var(--text-light);
+      }
+
+      .section {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 5rem 2rem;
+      }
+
+      .section-header {
+        margin-bottom: 3rem;
+      }
+
+      .section-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-weight: 900;
+        margin-bottom: 1rem;
+        letter-spacing: -0.02em;
+      }
+
+      .section-subtitle {
+        font-size: 1.2rem;
+        color: var(--text-light);
+        max-width: 700px;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+      }
+
+      .service-card {
+        background: var(--surface);
+        padding: 2.5rem;
+        border: 1px solid var(--border);
+        transition: all 0.3s;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .service-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 4px;
+        height: 0;
+        background: var(--accent);
+        transition: height 0.3s;
+      }
+
+      .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .service-card:hover::before {
+        height: 100%;
+      }
+
+      .service-number {
+        font-family: "Playfair Display", serif;
+        font-size: 3rem;
+        font-weight: 900;
+        color: var(--accent);
+        opacity: 0.2;
+        line-height: 1;
+        margin-bottom: 1rem;
+      }
+
+      .service-title {
+        font-family: "Playfair Display", serif;
+        font-size: 1.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+      }
+
+      .service-list {
+        list-style: none;
+      }
+
+      .service-list li {
+        padding-left: 1.5rem;
+        position: relative;
+        margin-bottom: 0.5rem;
+        font-size: 0.95rem;
+        color: var(--text-light);
+      }
+
+      .service-list li::before {
+        content: "→";
+        position: absolute;
+        left: 0;
+        color: var(--accent);
+      }
+
+      .samples-section {
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .category-tabs {
+        display: flex;
+        gap: 1rem;
+        margin-bottom: 3rem;
+        flex-wrap: wrap;
+        border-bottom: 2px solid var(--border);
+        padding-bottom: 1rem;
+      }
+
+      .tab {
+        padding: 0.75rem 1.5rem;
+        background: transparent;
+        border: none;
+        font-family: "Source Serif 4", serif;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        color: var(--text-light);
+        transition: all 0.3s;
+        position: relative;
+      }
+
+      .tab::after {
+        content: "";
+        position: absolute;
+        bottom: -1.1rem;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background: var(--accent);
+        transform: scaleX(0);
+        transition: transform 0.3s;
+      }
+
+      .tab.active {
+        color: var(--accent);
+      }
+
+      .tab.active::after {
+        transform: scaleX(1);
+      }
+
+      .tab:hover {
+        color: var(--accent);
+      }
+
+      .samples-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+        gap: 2rem;
+      }
+
+      .sample-card {
+        background: var(--background);
+        border: 1px solid var(--border);
+        overflow: hidden;
+        transition: all 0.3s;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .sample-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+      }
+
+      .sample-type {
+        background: var(--accent);
+        color: white;
+        padding: 0.5rem 1.5rem;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        font-weight: 600;
+      }
+
+      .sample-content {
+        padding: 2rem;
+        flex: 1;
+      }
+
+      .sample-title {
+        font-family: "Playfair Display", serif;
+        font-size: 1.4rem;
+        font-weight: 700;
+        margin-bottom: 0.75rem;
+        line-height: 1.3;
+      }
+
+      .sample-client {
+        font-size: 0.9rem;
+        color: var(--accent);
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+
+      .sample-description {
+        color: var(--text-light);
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      .sample-link {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        font-size: 0.9rem;
+        transition: gap 0.3s;
+      }
+
+      .sample-link:hover {
+        gap: 0.75rem;
+      }
+
+      .about-section {
+        background: var(--primary);
+        color: white;
+      }
+
+      .about-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+        align-items: start;
+      }
+
+      .about-text {
+        font-size: 1.1rem;
+        line-height: 1.8;
+      }
+
+      .about-text p {
+        margin-bottom: 1.5rem;
+      }
+
+      .profile-image-container {
+        float: left;
+        margin-right: 2rem;
+        margin-bottom: 1rem;
+      }
+
+      .profile-image {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 4px solid rgba(255, 255, 255, 0.2);
+        object-fit: cover;
+      }
+
+      .about-highlights {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 2rem;
+        border-left: 4px solid var(--accent);
+      }
+
+      .highlight-item {
+        margin-bottom: 1.5rem;
+        display: flex;
+        align-items: start;
+        gap: 1rem;
+      }
+
+      .highlight-icon {
+        color: var(--accent-bright);
+        font-size: 1.5rem;
+        flex-shrink: 0;
+      }
+
+      .highlight-text {
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+      }
+
+      .testimonial-card {
+        background: var(--surface);
+        padding: 2.5rem;
+        border: 1px solid var(--border);
+        position: relative;
+      }
+
+      .quote-mark {
+        font-family: "Playfair Display", serif;
+        font-size: 4rem;
+        color: var(--accent);
+        opacity: 0.2;
+        position: absolute;
+        top: 1rem;
+        left: 1.5rem;
+        line-height: 1;
+      }
+
+      .testimonial-text {
+        font-size: 1.05rem;
+        line-height: 1.7;
+        margin-bottom: 1.5rem;
+        position: relative;
+        font-style: italic;
+      }
+
+      .testimonial-author {
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .testimonial-role {
+        font-size: 0.9rem;
+        color: var(--text-light);
+      }
+
+      .contact-section {
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+      }
+
+      .contact-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+      }
+
+      .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: start;
+        gap: 1.5rem;
+      }
+
+      .contact-icon {
+        font-size: 1.5rem;
+        color: var(--accent);
+      }
+
+      .contact-details h3 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .contact-details a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      .contact-details a:hover {
+        text-decoration: underline;
+      }
+
+      .contact-form {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+      }
+
+      .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+
+      .form-group label {
+        font-weight: 600;
+        font-size: 0.95rem;
+      }
+
+      .form-group input,
+      .form-group textarea {
+        padding: 1rem;
+        border: 1px solid var(--border);
+        font-family: "Source Serif 4", serif;
+        font-size: 1rem;
+        background: var(--background);
+        transition: border-color 0.3s;
+      }
+
+      .form-group input:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: var(--accent);
+      }
+
+      .form-group textarea {
+        min-height: 150px;
+        resize: vertical;
+      }
+
+      .availability {
+        background: var(--background);
+        padding: 1.5rem;
+        border-left: 4px solid var(--accent);
+        margin-top: 2rem;
+        font-size: 0.95rem;
+        font-weight: 600;
+      }
+
+      .footer {
+        background: var(--primary);
+        color: white;
+        padding: 3rem 2rem;
+        text-align: center;
+      }
+
+      .footer-content {
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .footer-text {
+        font-size: 0.9rem;
+        opacity: 0.8;
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .header-content {
+          flex-direction: column;
+          gap: 1rem;
+        }
+
+        .nav {
+          width: 100%;
+          justify-content: center;
+        }
+
+        .hero {
+          padding: 3rem 1.5rem 2rem;
+        }
+
+        .hero-content {
+          grid-template-columns: 1fr;
+          gap: 3rem;
+        }
+
+        .hero-left {
+          max-width: 100%;
+        }
+
+        .section {
+          padding: 3rem 1.5rem;
+        }
+
+        .about-content,
+        .contact-content {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        .samples-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .services-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">Ebube Ejimone</div>
+        <nav class="nav">
+          <a href="#services">Services</a>
+          <a href="#samples">Samples</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-left">
+          <div class="kicker">
+            <span class="status-indicator"></span>
+            Open to Jobs
+          </div>
+          <h1 class="hero-headline">B2B Content That Converts</h1>
+          <p class="hero-deck">
+            I help SaaS and tech companies explain complex products through
+            SEO-optimized content, sales decks, and conversion-focused
+            copy—delivered 3x faster without sacrificing quality.
+          </p>
+
+          <div class="cta-group">
+            <a href="#samples" class="btn btn-primary">View Writing Samples</a>
+            <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+          </div>
+
+          <div class="featured-by">
+            <div class="featured-label">Content Featured & Linked By:</div>
+            <div class="featured-logos">
+              <span class="featured-item">Stripe</span>
+              <span class="featured-item">PayPal</span>
+              <span class="featured-item">Marqeta</span>
+              <span class="featured-item">TechCrunch</span>
+              <span class="featured-item">Forbes</span>
+              <span class="featured-item">VentureBeat</span>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-number">7+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">45+</span>
+              <span class="stat-label">Clients Served</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">$625M+</span>
+              <span class="stat-label">Client Exits Supported</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <h3 class="quick-form-title">Request One-Time Content</h3>
+          <p class="quick-form-subtitle">
+            Need a blog post, sales deck, or whitepaper? Let's discuss your
+            project—no commitment required.
+          </p>
+
+          <form class="quick-form">
+            <div class="form-group">
+              <label for="quick-name">Name *</label>
+              <input type="text" id="quick-name" name="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="quick-email">Email *</label>
+              <input type="email" id="quick-email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="quick-company">Company</label>
+              <input type="text" id="quick-company" name="company" />
+            </div>
+
+            <div class="form-group">
+              <label for="quick-content-type">Content Type</label>
+              <select id="quick-content-type" name="content-type">
+                <option value="">Select one...</option>
+                <option value="blog-seo">Blog Posts / SEO Content</option>
+                <option value="sales-deck">Sales Deck / Presentation</option>
+                <option value="whitepaper">Whitepaper / Case Study</option>
+                <option value="landing-page">Landing Page Copy</option>
+                <option value="email">Email Campaign</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="quick-details">Brief Details</label>
+              <textarea
+                id="quick-details"
+                name="details"
+                placeholder="Tell me about your project..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              Request a Quote
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="section-header">
+        <h2 class="section-title">What I Do</h2>
+        <p class="section-subtitle">
+          From SEO-optimized thought leadership to enterprise sales decks, I
+          craft content that positions your product as the obvious choice.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-number">01</div>
+          <h3 class="service-title">SEO Content & Thought Leadership</h3>
+          <ul class="service-list">
+            <li>Blog posts, articles, and comprehensive guides</li>
+            <li>Keyword research and content optimization</li>
+            <li>Link-worthy content that drives organic growth</li>
+            <li>Executive thought leadership pieces</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">02</div>
+          <h3 class="service-title">Sales & Marketing Content</h3>
+          <ul class="service-list">
+            <li>Presentation decks for enterprise sales</li>
+            <li>Pitch materials and investor decks</li>
+            <li>Landing pages and conversion copy</li>
+            <li>Product messaging and positioning</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">03</div>
+          <h3 class="service-title">Technical Writing</h3>
+          <ul class="service-list">
+            <li>Whitepapers and technical case studies</li>
+            <li>Product documentation and API guides</li>
+            <li>Complex concepts made accessible</li>
+            <li>Engineering-to-customer translations</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-number">04</div>
+          <h3 class="service-title">B2B Copywriting</h3>
+          <ul class="service-list">
+            <li>Email sequences and nurture campaigns</li>
+            <li>Ad copy (Google Ads, LinkedIn)</li>
+            <li>Website copy and brand messaging</li>
+            <li>Sales enablement materials</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="samples" class="section samples-section">
+      <div class="section-header">
+        <h2 class="section-title">Writing Samples</h2>
+        <p class="section-subtitle">
+          A selection of my work across different formats and industries.
+        </p>
+      </div>
+
+      <div class="category-tabs">
+        <button class="tab active">All Samples</button>
+        <button class="tab">Blog Posts & Articles</button>
+        <button class="tab">Sales Decks</button>
+        <button class="tab">Whitepapers</button>
+        <button class="tab">Landing Pages</button>
+      </div>
+
+      <div class="samples-grid">
+        <div class="sample-card">
+          <div class="sample-type">Article</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              The Role of Fintech in Modernizing Legacy Banking Systems
+            </h3>
+            <div class="sample-client">Forbes Tech Council</div>
+            <p class="sample-description">
+              Expert commentary on how fintech innovation is transforming
+              traditional banking infrastructure and enabling digital
+              transformation.
+            </p>
+            <a
+              href="https://www.forbes.com/councils/forbestechcouncil/2025/01/31/the-role-of-fintech-in-modernizing-legacy-banking-systems/"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Article</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              The Future of Core Banking in the Cloud Era
+            </h3>
+            <div class="sample-client">Forbes Tech Council</div>
+            <p class="sample-description">
+              Thought leadership piece exploring cloud-native banking
+              architectures and the shift away from monolithic core systems.
+            </p>
+            <a
+              href="https://www.forbes.com/councils/forbestechcouncil/2025/03/10/the-future-of-core-banking-in-the-cloud-era/"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Article</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              The Opportunity in Offering Credit Without a Credit Card
+            </h3>
+            <div class="sample-client">Forbes Tech Council</div>
+            <p class="sample-description">
+              Analysis of emerging credit models and alternative financing
+              solutions disrupting traditional card-based lending.
+            </p>
+            <a
+              href="https://www.forbes.com/councils/forbestechcouncil/2025/10/21/the-opportunity-in-offering-credit-without-a-credit-card/"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Article</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              The Next Fintech Unicorns Will Be Built on Invisible
+              Infrastructure
+            </h3>
+            <div class="sample-client">Forbes Tech Council</div>
+            <p class="sample-description">
+              Strategic insights on embedded finance and
+              infrastructure-as-a-service as the foundation for next-generation
+              fintech companies.
+            </p>
+            <a
+              href="https://www.forbes.com/councils/forbestechcouncil/2025/06/10/the-next-fintech-unicorns-will-be-built-on-invisible-infrastructure/"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Article</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              Proven Ways to Foster Project Ownership Among Dev Teams
+            </h3>
+            <div class="sample-client">Forbes Tech Council</div>
+            <p class="sample-description">
+              Leadership insights on building engineering culture and empowering
+              development teams through ownership and autonomy.
+            </p>
+            <a
+              href="https://www.forbes.com/councils/forbestechcouncil/2025/07/03/proven-ways-to-foster-project-ownership-among-dev-teams/"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Blog Post</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              Contactless Payment Statistics: Complete Industry Analysis
+            </h3>
+            <div class="sample-client">Absrbd.com • Featured Publication</div>
+            <p class="sample-description">
+              Comprehensive statistical analysis of contactless payment adoption
+              and trends. Earned backlink from PayPal.
+            </p>
+            <a
+              href="https://www.absrbd.com/post/contactless-payment-statistics"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Blog Post</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              Cross-Border Payment Statistics: Global Market Insights
+            </h3>
+            <div class="sample-client">Absrbd.com • Featured Publication</div>
+            <p class="sample-description">
+              In-depth research piece on cross-border payment trends with
+              data-driven insights. Secured backlinks from Stripe and other
+              major fintech platforms.
+            </p>
+            <a
+              href="https://www.absrbd.com/post/cross-border-payment-statistics"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Article</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              Digital Banking Statistics: The Future of Financial Services
+            </h3>
+            <div class="sample-client">Absrbd.com • Featured Publication</div>
+            <p class="sample-description">
+              Comprehensive guide to digital banking transformation with market
+              data and industry forecasts.
+            </p>
+            <a
+              href="https://absrbd.com/post/digital-banking-statistics"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Article</div>
+          <div class="sample-content">
+            <h3 class="sample-title">Peer-to-Peer (P2P) Lending Statistics</h3>
+            <div class="sample-client">Absrbd.com • Featured Publication</div>
+            <p class="sample-description">
+              Statistical deep-dive into P2P lending market dynamics. Earned
+              backlink from Investopedia and other authoritative financial
+              sites.
+            </p>
+            <a
+              href="https://absrbd.com/post/peer-peer-p2p-lending-statistics"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Blog Post</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              Crowdfunding Statistics: Industry Growth & Trends
+            </h3>
+            <div class="sample-client">Absrbd.com • Featured Publication</div>
+            <p class="sample-description">
+              Data-rich analysis of the crowdfunding ecosystem with actionable
+              insights for platforms and investors.
+            </p>
+            <a
+              href="https://absrbd.com/post/crowdfunding-statistics"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Article</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              Robo-Advisor Statistics: Automated Investment Trends
+            </h3>
+            <div class="sample-client">Absrbd.com • Featured Publication</div>
+            <p class="sample-description">
+              Comprehensive research on robo-advisor adoption, market size, and
+              growth projections with supporting data.
+            </p>
+            <a
+              href="https://absrbd.com/post/robo-advisor-statistics"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Landing Page</div>
+          <div class="sample-content">
+            <h3 class="sample-title">Outsella: Sales Automation Platform</h3>
+            <div class="sample-client">B2B SaaS</div>
+            <p class="sample-description">
+              Conversion-optimized landing page copy for sales automation
+              software, featuring clear value propositions and strategic CTAs.
+            </p>
+            <a
+              href="https://outsella-v2.webflow.io/"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Landing Page</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              BuildBusters: Construction Management Software
+            </h3>
+            <div class="sample-client">Construction Tech</div>
+            <p class="sample-description">
+              Complete website copy for construction management platform,
+              balancing technical features with user benefits.
+            </p>
+            <a
+              href="https://buildbusters.webflow.io"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Landing Page</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              ViralCMO: Marketing Leadership Platform
+            </h3>
+            <div class="sample-client">Marketing SaaS</div>
+            <p class="sample-description">
+              Persuasive landing page copy for CMO-level marketing services with
+              authority-building messaging.
+            </p>
+            <a
+              href="https://viralcmo.webflow.io/"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Landing Page</div>
+          <div class="sample-content">
+            <h3 class="sample-title">
+              ExpertLayer: Professional Services Marketplace
+            </h3>
+            <div class="sample-client">Marketplace Platform</div>
+            <p class="sample-description">
+              Clear, benefit-focused copy for professional services platform
+              connecting experts with clients.
+            </p>
+            <a
+              href="http://expertlayer.webflow.io/"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Landing Page</div>
+          <div class="sample-content">
+            <h3 class="sample-title">Dwell: Real Estate Technology</h3>
+            <div class="sample-client">PropTech</div>
+            <p class="sample-description">
+              Modern, user-centric website copy for real estate technology
+              platform with emotional and functional appeals.
+            </p>
+            <a
+              href="http://dwell.webflow.io/"
+              target="_blank"
+              class="sample-link"
+              >View Sample →</a
+            >
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Sales Deck</div>
+          <div class="sample-content">
+            <h3 class="sample-title">Enterprise Sales Presentations</h3>
+            <div class="sample-client">Confidential Clients</div>
+            <p class="sample-description">
+              Custom sales decks for B2B SaaS and fintech companies. Due to
+              client confidentiality, samples available upon request with signed
+              NDA.
+            </p>
+            <a href="#contact" class="sample-link">Request Samples →</a>
+          </div>
+        </div>
+
+        <div class="sample-card">
+          <div class="sample-type">Whitepaper</div>
+          <div class="sample-content">
+            <h3 class="sample-title">Technical Whitepapers & Case Studies</h3>
+            <div class="sample-client">Confidential Clients</div>
+            <p class="sample-description">
+              In-depth technical whitepapers and case studies for enterprise
+              clients in fintech, SaaS, and tech industries. Available upon
+              request due to confidentiality agreements.
+            </p>
+            <a href="#contact" class="sample-link">Request Samples →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text">
+          <div class="profile-image-container">
+            <img
+              src="Profile Picture.jpg"
+              alt="Ebube Ejimone"
+              class="profile-image"
+            />
+          </div>
+
+          <p>
+            I'm a technical content writer and marketing copywriter with an
+            engineering background and 7 years of experience helping B2B SaaS,
+            fintech, and tech companies communicate complex products clearly.
+          </p>
+
+          <p>
+            What makes me different? I understand the product from the inside
+            out. My engineering degree means I can grasp technical architecture,
+            talk to your developers, and translate features into customer
+            benefits without losing accuracy.
+          </p>
+
+          <p>
+            I've worked with companies through major growth milestones—including
+            supporting three exits totaling over $625M—and co-founded
+            Absrbd.com, a content platform that grew to DR57 in just 6 months
+            with backlinks from Stripe, PayPal, and Marqeta.
+          </p>
+
+          <p>
+            As a Top 1% AI specialist, I leverage cutting-edge tools to deliver
+            premium content 3x faster, which means you get more without
+            compromising quality.
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <div class="highlight-icon">✓</div>
+            <div class="highlight-text">
+              <strong>Engineering Background:</strong> Can understand and
+              explain technical products with accuracy
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-icon">✓</div>
+            <div class="highlight-text">
+              <strong>7 Years B2B Experience:</strong> Deep expertise in SaaS,
+              fintech, and tech startups
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-icon">✓</div>
+            <div class="highlight-text">
+              <strong>Co-founded Absrbd.com:</strong> Grew to DR57 in 6 months,
+              securing backlinks from major tech companies
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-icon">✓</div>
+            <div class="highlight-text">
+              <strong>Supported $625M+ Exits:</strong> Worked with companies
+              through successful acquisitions
+            </div>
+          </div>
+
+          <div class="highlight-item">
+            <div class="highlight-icon">✓</div>
+            <div class="highlight-text">
+              <strong>Top 1% AI Specialist:</strong> Deliver high-volume,
+              premium content 3x faster
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title">What Clients Say</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">
+            Ebube's ability to translate complex technical concepts into
+            compelling marketing copy is unmatched. She helped us increase our
+            organic traffic by 300% in six months.
+          </p>
+          <div class="testimonial-author">Sarah Mitchell</div>
+          <div class="testimonial-role">
+            VP of Marketing, Enterprise SaaS Company
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">
+            The sales deck Ebube created was instrumental in closing our largest
+            enterprise deal. Her understanding of both the technical product and
+            buyer psychology is exceptional.
+          </p>
+          <div class="testimonial-author">Michael Chen</div>
+          <div class="testimonial-role">
+            Head of Sales, B2B Fintech Platform
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">
+            Ebube doesn't just write—she thinks strategically about positioning
+            and messaging. Her content helped us attract backlinks from top-tier
+            publications and establish thought leadership in our space.
+          </p>
+          <div class="testimonial-author">Jessica Rodriguez</div>
+          <div class="testimonial-role">
+            Content Director, Payment Technology Company
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">
+            We needed someone who could understand our API documentation and
+            create content that resonated with developers. Ebube delivered
+            exactly that, and our developer adoption rate doubled.
+          </p>
+          <div class="testimonial-author">David Park</div>
+          <div class="testimonial-role">CTO, Developer Tools Startup</div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">
+            Working with Ebube was like having a senior product marketer on our
+            team. She quickly understood our value proposition and created
+            whitepaper content that generated 50+ qualified leads.
+          </p>
+          <div class="testimonial-author">Amanda Thompson</div>
+          <div class="testimonial-role">CMO, B2B Analytics Platform</div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="quote-mark">"</div>
+          <p class="testimonial-text">
+            Ebube's technical writing is remarkably clear and accurate. She took
+            our complex blockchain infrastructure and made it accessible to
+            non-technical decision makers, which was crucial for our Series B
+            fundraise.
+          </p>
+          <div class="testimonial-author">Ryan Patel</div>
+          <div class="testimonial-role">CEO, Web3 Infrastructure Company</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="section-header">
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle">
+          Available for contract, freelance, or full-time roles.
+        </p>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div class="contact-details">
+              <h3>Email</h3>
+              <a
+                href="/cdn-cgi/l/email-protection#086d62616567666d6f7a69667c486f65696164266b6765"
+                ><span
+                  class="__cf_email__"
+                  data-cfemail="f6939c9f9b9998939184979882b6919b979f9ad895999b"
+                  >gejimone@gmail.com</span
+                ></a
+              >
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📱</div>
+            <div class="contact-details">
+              <h3>Phone</h3>
+              <a href="tel:+18326990608">+1 (832) 699-0608</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">💼</div>
+            <div class="contact-details">
+              <h3>LinkedIn</h3>
+              <a href="https://linkedin.com/in/grantaejimone" target="_blank"
+                >linkedin.com/in/grantaejimone</a
+              >
+            </div>
+          </div>
+
+          <div class="availability">
+            <strong>Current Availability:</strong> Open to new projects and
+            opportunities
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="footer-text">© 2026 Ebube Ejimone. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script
+      data-cfasync="false"
+      src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"
+    ></script>
+    <script>
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Tab functionality with filtering
+      document.querySelectorAll(".tab").forEach((tab) => {
+        tab.addEventListener("click", function () {
+          // Update active tab
+          document
+            .querySelectorAll(".tab")
+            .forEach((t) => t.classList.remove("active"));
+          this.classList.add("active");
+
+          // Get the filter category from tab text
+          const filterText = this.textContent.trim();
+          const sampleCards = document.querySelectorAll(".sample-card");
+
+          // Show/hide cards based on filter
+          sampleCards.forEach((card) => {
+            const sampleType = card.querySelector(".sample-type").textContent;
+
+            if (filterText === "All Samples") {
+              card.style.display = "flex";
+            } else if (
+              filterText === "Blog Posts & Articles" &&
+              (sampleType === "Blog Post" || sampleType === "Article")
+            ) {
+              card.style.display = "flex";
+            } else if (
+              filterText === "Sales Decks" &&
+              sampleType === "Sales Deck"
+            ) {
+              card.style.display = "flex";
+            } else if (
+              filterText === "Whitepapers" &&
+              (sampleType === "Whitepaper" || sampleType === "Case Study")
+            ) {
+              card.style.display = "flex";
+            } else if (
+              filterText === "Landing Pages" &&
+              sampleType === "Landing Page"
+            ) {
+              card.style.display = "flex";
+            } else {
+              card.style.display = "none";
+            }
+          });
+        });
+      });
+
+      // EmailJS Configuration
+      const EMAILJS_SERVICE_ID = "service_31q092a";
+      const EMAILJS_TEMPLATE_ID = "template_uhyxr8b";
+
+      // Helper function to send email via EmailJS
+      function sendEmail(form, formType) {
+        const submitBtn = form.querySelector('button[type="submit"]');
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = "Sending...";
+        submitBtn.disabled = true;
+
+        // Get form data
+        const formData = new FormData(form);
+        const templateParams = {
+          name: formData.get("name") || "",
+          email: formData.get("email") || "",
+          message: formData.get("message") || "",
+          title:
+            formType === "quick"
+              ? `Quick Inquiry: ${formData.get("project-type") || "General"}`
+              : `Contact Form: ${formData.get("company") || "No Company"}`,
+        };
+
+        emailjs
+          .send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
+          .then(function (response) {
+            console.log(
+              "Email sent successfully!",
+              response.status,
+              response.text,
+            );
+            submitBtn.textContent = "✓ Sent!";
+            submitBtn.style.background = "#10b981";
+            form.reset();
+            setTimeout(() => {
+              submitBtn.textContent = originalText;
+              submitBtn.style.background = "";
+              submitBtn.disabled = false;
+            }, 3000);
+          })
+          .catch(function (error) {
+            console.error("Failed to send email:", error);
+            submitBtn.textContent = "Failed - Try Again";
+            submitBtn.style.background = "#ef4444";
+            submitBtn.disabled = false;
+            setTimeout(() => {
+              submitBtn.textContent = originalText;
+              submitBtn.style.background = "";
+            }, 3000);
+          });
+      }
+
+      // Quick form submission (hero section)
+      document
+        .querySelector(".quick-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          sendEmail(this, "quick");
+        });
+
+      // Main contact form submission
+      document
+        .querySelector(".contact-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          sendEmail(this, "contact");
+        });
+    </script>
+  </body>
+</html>
